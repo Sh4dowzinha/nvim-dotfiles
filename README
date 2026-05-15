@@ -1,0 +1,6 @@
+My neovim dotfiles
+
+
+Super simple setup using vim.pack builtin plugin manager (requires neovim 0.12 or newer)
+
+Remove anything related to colorscheme.lua if you're not using the noctalia shell neovim integration
